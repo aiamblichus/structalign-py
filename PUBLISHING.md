@@ -2,6 +2,8 @@
 
 This project follows **Semantic Versioning** and uses **uv** for versioning, build, and publish.
 
+You can run the same workflow via `make` shortcuts (see `Makefile`), e.g. `make test`, `make release-patch`, `make build`, `make publish-pypi`.
+
 ## 1) Prepare release
 
 ```bash

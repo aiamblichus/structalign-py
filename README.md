@@ -64,6 +64,16 @@ uv run pytest
 uv run python main.py
 ```
 
+## Convenience Commands (Makefile)
+
+```bash
+make test
+make build
+make release-patch   # or release-minor / release-major
+make publish-testpypi
+make publish-pypi
+```
+
 ## Versioning & Publishing
 
 This project follows **Semantic Versioning**.
