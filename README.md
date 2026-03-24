@@ -63,3 +63,15 @@ else:
 uv run pytest
 uv run python main.py
 ```
+
+## Versioning & Publishing
+
+This project follows **Semantic Versioning**.
+
+```bash
+uv version --bump patch   # or minor / major
+uv build
+uv publish --index pypi --token "$UV_PUBLISH_TOKEN"
+```
+
+For full release instructions (including TestPyPI and GitHub Actions), see [PUBLISHING.md](./PUBLISHING.md).
