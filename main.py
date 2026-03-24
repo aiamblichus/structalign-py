@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from pydantic import BaseModel
 
-from baml_sap_py import create_prompt_with_schema, parse_response
+from structalign import create_prompt_with_schema, parse_response
 
 
 class User(BaseModel):

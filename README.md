@@ -1,4 +1,4 @@
-# baml-sap-py
+# structalign
 
 Python port of BAML's **Schema-Aligned Parsing (SAP)** algorithm, using **Pydantic** for schema definition and validation.
 
@@ -22,7 +22,7 @@ uv sync
 
 ```python
 from pydantic import BaseModel
-from baml_sap_py import create_prompt_with_schema, parse_response
+from structalign import create_prompt_with_schema, parse_response
 
 class User(BaseModel):
     name: str

@@ -5,7 +5,7 @@ from typing import Literal
 
 from pydantic import BaseModel, Field
 
-from baml_sap_py import (
+from structalign import (
     coerce_value,
     create_prompt_with_schema,
     extract_json,
